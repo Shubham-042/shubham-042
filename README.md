@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 I’m currently working on MERN Stack Projects and improving my Data Structures & Algorithms skills in Java.<br><br>👯 I’m looking to collaborate on Open Source Projects, Web Development Projects, and Java-based applications.<br><br>🤝 I’m looking for help with Full Stack Development, System Design, and Open Source Contributions.<br><br>🌱 I’m currently learning JavaScript, Node.js, Express.js, MongoDB, React.js, and Advanced DSA.<br><br>💬 Ask me about Java, DSA, OOP, Operating Systems, DBMS, and Web Development.<br><br>⚡ Fun fact: I enjoy solving coding problems and turning ideas into real-world projects.
+💻 I’m currently working with the Spring Framework and building full-stack applications using Java.<br><br>👯 I’m looking to collaborate on Open Source Projects, Web Development Projects, and Java-based applications.<br><br>🤝 I’m looking for help with Full Stack Development, System Design, and Open Source Contributions.<br><br>🌱 I’m currently learning Spring Boot, Spring MVC, Spring Security, JWT Authentication, Microservices, REST APIs, Hibernate, and JPA.<br><br>💬 Ask me about Java, DSA, OOP, Operating Systems, DBMS, and Web Development.<br><br>⚡ Fun fact: I enjoy solving coding problems and turning ideas into real-world projects.
 
 
 ## 🌐 Socials:
